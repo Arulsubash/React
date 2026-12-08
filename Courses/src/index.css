@@ -1,0 +1,27 @@
+.card {
+  background-color: beige;
+  text-align: center;
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 200px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+}
+
+img {
+  max-width: 200px;
+  max-height: 100px;
+}
+
+h3 {
+  border-top: 1px solid gray;
+  padding: 10px;
+}
+
+button {
+  background-color: beige;
+  border-radius: 5px;
+  margin: 3px;
+}
