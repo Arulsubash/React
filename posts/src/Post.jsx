@@ -4,7 +4,7 @@ function Post(props) {
 
     const navigate = useNavigate();
     return(
-        <div className="postBox" onClick={()=> navigate('/post/8' + props.id)}>
+        <div className="postBox" onClick={()=> navigate('/post/' + props.id)}>
             <h3 className="title">Title:{props.title}</h3>
             <p className="userId">UserId:{props.userId}</p>
             <p className="msg">{props.msg}</p>
