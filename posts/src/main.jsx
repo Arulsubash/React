@@ -8,7 +8,8 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 const router = createBrowserRouter([
   {
     path : '/',
-    element : <UserList />
+    element : <UserList />,
+    errorElement: <h1>error</h1>
   },
   {
     path : '/posts',
