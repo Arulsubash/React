@@ -1,0 +1,153 @@
+{
+  "students" : [
+  {
+    "id": 1,
+    "fullName": "Arun Kumar",
+    "email": "arun.kumar@gmail.com",
+    "phone": "9876543210",
+    "department": "Computer Science",
+    "year": 1,
+    "admissionDate": "2025-06-15",
+    "profileImage": ""
+  },
+  {
+    "id": 2,
+    "fullName": "Priya Sharma",
+    "email": "priya.sharma@gmail.com",
+    "phone": "9876543211",
+    "department": "Information Technology",
+    "year": 2,
+    "admissionDate": "2024-07-10",
+    "profileImage": ""
+  },
+  {
+    "id": 3,
+    "fullName": "Rahul Raj",
+    "email": "rahul.raj@gmail.com",
+    "phone": "9876543212",
+    "department": "Computer Science",
+    "year": 3,
+    "admissionDate": "2023-06-20",
+    "profileImage": ""
+  },
+  {
+    "id": 4,
+    "fullName": "Divya Priya",
+    "email": "divya.priya@gmail.com",
+    "phone": "9876543213",
+    "department": "Commerce",
+    "year": 1,
+    "admissionDate": "2025-06-18",
+    "profileImage": ""
+  },
+  {
+    "id": 5,
+    "fullName": "Vijay Kumar",
+    "email": "vijay.kumar@gmail.com",
+    "phone": "9876543214",
+    "department": "Mathematics",
+    "year": 2,
+    "admissionDate": "2024-06-12",
+    "profileImage": ""
+  },
+  {
+    "id": 6,
+    "fullName": "Sneha Devi",
+    "email": "sneha.devi@gmail.com",
+    "phone": "9876543215",
+    "department": "Information Technology",
+    "year": 3,
+    "admissionDate": "2023-07-05",
+    "profileImage": ""
+  },
+  {
+    "id": 7,
+    "fullName": "Karthik Raj",
+    "email": "karthik.raj@gmail.com",
+    "phone": "9876543216",
+    "department": "Computer Science",
+    "year": 1,
+    "admissionDate": "2025-06-22",
+    "profileImage": ""
+  },
+  {
+    "id": 8,
+    "fullName": "Meena Lakshmi",
+    "email": "meena.lakshmi@gmail.com",
+    "phone": "9876543217",
+    "department": "Commerce",
+    "year": 2,
+    "admissionDate": "2024-07-15",
+    "profileImage": ""
+  },
+  {
+    "id": 9,
+    "fullName": "Sanjay Kumar",
+    "email": "sanjay.kumar@gmail.com",
+    "phone": "9876543218",
+    "department": "Mathematics",
+    "year": 3,
+    "admissionDate": "2023-06-25",
+    "profileImage": ""
+  },
+  {
+    "id": 10,
+    "fullName": "Anitha Rani",
+    "email": "anitha.rani@gmail.com",
+    "phone": "9876543219",
+    "department": "Information Technology",
+    "year": 1,
+    "admissionDate": "2025-07-01",
+    "profileImage": ""
+  },
+  {
+    "id": 11,
+    "fullName": "Praveen Kumar",
+    "email": "praveen.kumar@gmail.com",
+    "phone": "9876543220",
+    "department": "Computer Science",
+    "year": 2,
+    "admissionDate": "2024-06-28",
+    "profileImage": ""
+  },
+  {
+    "id": 12,
+    "fullName": "Kavya Sri",
+    "email": "kavya.sri@gmail.com",
+    "phone": "9876543221",
+    "department": "Commerce",
+    "year": 3,
+    "admissionDate": "2023-07-12",
+    "profileImage": ""
+  },
+  {
+    "id": 13,
+    "fullName": "Mohammed Ashraf",
+    "email": "ashraf@gmail.com",
+    "phone": "9876543222",
+    "department": "Mathematics",
+    "year": 1,
+    "admissionDate": "2025-06-30",
+    "profileImage": ""
+  },
+  {
+    "id": 14,
+    "fullName": "Nithya Devi",
+    "email": "nithya.devi@gmail.com",
+    "phone": "9876543223",
+    "department": "Computer Science",
+    "year": 2,
+    "admissionDate": "2024-07-08",
+    "profileImage": ""
+  },
+  {
+    "id": 15,
+    "fullName": "Surya Prakash",
+    "email": "surya.prakash@gmail.com",
+    "phone": "9876543224",
+    "department": "Information Technology",
+    "year": 3,
+    "admissionDate": "2023-06-17",
+    "profileImage": ""
+  }
+]}
