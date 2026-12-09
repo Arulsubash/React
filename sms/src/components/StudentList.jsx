@@ -64,7 +64,7 @@ function StudentList() {
                         />
                     </td>
                     <td>{student.id}</td>
-                    <td>{student.fullname}</td>
+                    <td>{student.fullName}</td>
                     <td>{student.department}</td>
                     <td>{student.year}</td>
                     <td>{student.email}</td>
