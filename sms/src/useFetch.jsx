@@ -17,7 +17,11 @@ function useFetch(url) {
             return response.json();
         })
         .then((datas) => setDatas(datas))
-        .catch((e) => setError(e));
+        .catch((e) => {
+            if(e != "AbortError: signal is aborted without reason") {
+                setError(e);
+            }
+        });
 
         return(() => controller.abort())
     }, [url])

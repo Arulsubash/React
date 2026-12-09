@@ -1,15 +1,21 @@
 import Home from "./pages/Home.jsx"
 import Students from "./components/StudentList.jsx"
+import StudentForm from "./components/StudentForm.jsx"
 import {createBrowserRouter, RouterProvider} from "react-router-dom"
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <Home></Home>
+    element: <Home></Home>,
+    errorElement: <p>404 Page not found.</p>
   },
   {
     path: "/students",
     element: <Students></Students>
+  },
+  {
+    path: "/update",
+    element: <StudentForm></StudentForm>
   }
 ])
 

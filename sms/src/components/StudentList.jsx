@@ -5,9 +5,15 @@ function StudentList() {
 
     const [students, error] = useFetch("http://localhost:3000/students");
 
+    setTimeout(() => {
+        if(error) {
+            alert(error);
+        }
+    }, 1000)
+
     return(
         <>
-        <Navbar page="Students"></Navbar>
+        <Navbar name="Students"></Navbar>
         <div className="container mt-4">
 
             <div className="m-5 d-flex flex-row gap-10 align-items-center justify-content-center ">
@@ -55,7 +61,7 @@ function StudentList() {
                 </thead>
 
                 <tbody>
-                  { students.map((student) => <tr>
+                  { students.map((student) => <tr key={student.id}>
                     <td>
                         <img
                         src={student.profileImage}

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom"
 
-function Navbar() {
+function Navbar(props) {
     return(
         <nav className="navbar md:navbar-expand bg-1">
             <div className="container-fluid">
@@ -15,15 +15,15 @@ function Navbar() {
                 </div>
                 <div className="drawer-body mb-2 md:mb-0">
                     <ul className="nav navbar-nav me-auto">
-                    <li className="nav-item">
+                    { props.name != "Home" && <li className="nav-item">
                         <Link className="nav-link active" aria-current="page" to="/">Home</Link>
-                    </li>
-                    <li className="nav-item">
+                    </li>}
+                    { props.name != "Students" && <li className="nav-item">
                         <Link className="nav-link" to="/students">Students</Link>
-                    </li>
-                    <li className="nav-item">
-                        <a className="nav-link" href="#">Add Student</a>
-                    </li>
+                    </li>}
+                    { props.name != "Add Student" && <li className="nav-item">
+                        <Link className="nav-link" to="/update">Add Student</Link>
+                    </li>}
                     </ul>
                 </div>
                 </dialog>
