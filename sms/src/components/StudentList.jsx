@@ -6,6 +6,7 @@ function StudentList() {
 
     const [students, setStudents] = useState([]);
     const [filteredStudents, setFilteredStudents] = useState([]);
+    const [search, setSearch] = useState("");
 
     const [data, error] = useFetch("http://localhost:3000/students");
 
@@ -17,6 +18,10 @@ function StudentList() {
             setStudents(data);
         }
     }, [data, error]);
+
+    function handleSearch(event) {
+        setSearch(event.target.value);
+    }
 
     function handleFilt(event) {
         setFilt(event.target.value);
@@ -66,6 +71,16 @@ function StudentList() {
 
     }, [sort]);
 
+    useEffect(() => {
+        let result = [...students]
+        if (search !== "") {
+            result = result.filter(
+            student => student.fullName.toLowerCase().includes(search.toLowerCase())
+        );
+        setFilteredStudents(result);
+    }
+    }, [search])
+
 
     return (
         <>
@@ -76,7 +91,7 @@ function StudentList() {
                         <input
                             type="text"
                             className="form-control"
-                            placeholder="Search students..."/>
+                            placeholder="Search students..." value={search} onChange={handleSearch} />
                     </div>
 
                     <div className="col-md-4">
