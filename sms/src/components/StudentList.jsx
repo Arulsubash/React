@@ -1,8 +1,10 @@
 import useFetch from "/src/useFetch.jsx"
 import Navbar from "./Navbar.jsx"
 import { useState, useEffect } from "react"
+import {useNavigate} from 'react-router-dom'
 
 function StudentList() {
+    const navigate = useNavigate();
 
     const [students, setStudents] = useState([]);
     const [filteredStudents, setFilteredStudents] = useState([]);
@@ -143,7 +145,7 @@ function StudentList() {
                             </thead>
                             <tbody>
                                 {filteredStudents.map(student => (
-                                    <tr key={student.id}>
+                                    <tr key={student.id} onClick={()=> navigate(`/update/${student.id}`)}>
                                         <td>
                                             <img
                                                 src={student.profileImage}

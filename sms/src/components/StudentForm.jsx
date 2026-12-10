@@ -1,10 +1,10 @@
 import Navbar from "./Navbar.jsx"
-import { useNavigate } from "react-router-dom"
+import { useNavigate, useParams } from "react-router-dom"
 import { useState } from 'react';
-import axios from 'axios';
+import axios from 'axios'; 
 
 const info = {
-    id: "",
+    id: null,
     fullName: "",
     email: "",
     phone: "",
@@ -15,10 +15,12 @@ const info = {
 }
 
 function StudentForm() {
+    const {id} = useParams();
     const navigate = useNavigate();
     const [student, setStudent] = useState(info);
 
     const handleSubmit = async () => {
+        setStudent({ ...student, [id]: id });
         axios.post("http://localhost:3000/students", student);
         setStudent(info);
     }
@@ -38,15 +40,6 @@ function StudentForm() {
 
             <div className="card-body">
                 <form onSubmit={handleSubmit}>
-                
-                <div className="mb-3">
-                    <label className="form-label">Id</label>
-                    <input name="id" value={student.id}
-                    type="number"
-                    className="form-control"
-                    placeholder="Enter your id"
-                    required onChange={handleInput} />
-                </div>
 
                 {/* Full Name */}
                 <div className="mb-3">
@@ -122,7 +115,7 @@ function StudentForm() {
                 <div className="d-flex gap-2">
                     <button type="submit" className="btn btn-primary">Submit</button>
 
-                    <button type="button" className="btn btn-secondary" onClick={()=> navigate("/")}>
+                    <button type="button" className="btn btn-secondary" onClick={()=> navigate("/students")}>
                     Cancel
                     </button>
                 </div>

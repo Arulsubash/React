@@ -22,7 +22,7 @@ function Navbar(props) {
                         <Link className="nav-link" to="/students">Students</Link>
                     </li>}
                     { props.name != "Add Student" && <li className="nav-item">
-                        <Link className="nav-link" to="/update">Add Student</Link>
+                        <Link className="nav-link" to={`/update/${props.id}`}>Add Student</Link>
                     </li>}
                     </ul>
                 </div>
