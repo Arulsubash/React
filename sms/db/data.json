@@ -8,7 +8,7 @@
       "department": "Computer Science",
       "year": 1,
       "admissionDate": "2025-06-15",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "2",
@@ -18,7 +18,7 @@
       "department": "Information Technology",
       "year": 2,
       "admissionDate": "2024-07-10",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "3",
@@ -28,7 +28,7 @@
       "department": "Computer Science",
       "year": 3,
       "admissionDate": "2023-06-20",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "4",
@@ -38,7 +38,7 @@
       "department": "Commerce",
       "year": 1,
       "admissionDate": "2025-06-18",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "5",
@@ -48,7 +48,7 @@
       "department": "Mathematics",
       "year": 2,
       "admissionDate": "2024-06-12",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "6",
@@ -58,7 +58,7 @@
       "department": "Information Technology",
       "year": 3,
       "admissionDate": "2023-07-05",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "7",
@@ -68,7 +68,7 @@
       "department": "Computer Science",
       "year": 1,
       "admissionDate": "2025-06-22",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "8",
@@ -78,7 +78,7 @@
       "department": "Commerce",
       "year": 2,
       "admissionDate": "2024-07-15",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "9",
@@ -88,7 +88,7 @@
       "department": "Mathematics",
       "year": 3,
       "admissionDate": "2023-06-25",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "10",
@@ -98,7 +98,7 @@
       "department": "Information Technology",
       "year": 1,
       "admissionDate": "2025-07-01",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "11",
@@ -108,7 +108,7 @@
       "department": "Computer Science",
       "year": 2,
       "admissionDate": "2024-06-28",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "12",
@@ -118,7 +118,7 @@
       "department": "Commerce",
       "year": 3,
       "admissionDate": "2023-07-12",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "13",
@@ -128,7 +128,7 @@
       "department": "Mathematics",
       "year": 1,
       "admissionDate": "2025-06-30",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "14",
@@ -138,7 +138,7 @@
       "department": "Computer Science",
       "year": 2,
       "admissionDate": "2024-07-08",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "15",
@@ -148,7 +148,7 @@
       "department": "Information Technology",
       "year": 3,
       "admissionDate": "2023-06-17",
-      "profileImage": ""
+      "profileImage": null
     },
     {
       "id": "LM7kT01C7e4",
@@ -158,7 +158,7 @@
       "department": "",
       "year": "3",
       "AdmissionDate": "2023-05-25",
-      "profileImage": ""
+      "profileImage": null
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

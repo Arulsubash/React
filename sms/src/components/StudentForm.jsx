@@ -11,7 +11,7 @@ const info = {
     department: "",
     year: "",
     AdmissionDate: "",
-    profileImage: ""
+    profileImage: null
 }
 
 function StudentForm() {
