@@ -149,6 +149,16 @@
       "year": 3,
       "admissionDate": "2023-06-17",
       "profileImage": ""
+    },
+    {
+      "id": "LM7kT01C7e4",
+      "fullName": "Subash A",
+      "email": "enquiry@marumalarchi.in",
+      "phone": "7845482898",
+      "department": "",
+      "year": "3",
+      "AdmissionDate": "2023-05-25",
+      "profileImage": ""
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

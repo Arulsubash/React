@@ -1,15 +1,42 @@
 import useFetch from "/src/useFetch.jsx"
 import Navbar from "./Navbar.jsx"
+import { useState} from "react"
 
 function StudentList() {
 
-    const [students, error] = useFetch("http://localhost:3000/students");
+    let [students, error] = useFetch("http://localhost:3000/students");
+    const [filt, setFilt] = useState("");
+    const [sort, setSort] = useState("");
 
-    setTimeout(() => {
-        if(error) {
-            alert(error);
+    function handleFilt(event) {
+        setFilt(event.target.value);
+    }
+
+    if(filt && filt != "All Departments") {
+        const filterResult  = students.filter((student) => student.department == filt);
+        students = filterResult;
+    }
+
+    function handleSort(event) {
+        setSort(event.target.value);
+    }
+
+    if(sort && sort != "Sort By") {
+        let sortResult;
+        if(sort == "Year Ascending") {
+            sortResult  = students.sort((x,y) => x.year - y.year);
         }
-    }, 1000)
+        else if(sort == "Year Descending") {
+            sortResult  = students.sort((x,y) => y.year - x.year);
+        }
+        else if(sort == "Name A-Z") {
+            sortResult  = students.sort((x,y) => x.fullName.localeCompare(y.fullName));
+        }
+        else if(sort == "Name Z-A") {
+            sortResult  = students.sort((x,y) => y.fullName.localeCompare(x.fullName));
+        }
+        students = sortResult;
+    }
 
     return(
         <>
@@ -26,7 +53,7 @@ function StudentList() {
                 </div>
 
                 <div className="col-md-4">
-                <select className="form-select">
+                <select className="form-select" value={filt} onChange={handleFilt}>
                     <option>All Departments</option>
                     <option>Computer Science</option>
                     <option>Information Technology</option>
@@ -36,7 +63,7 @@ function StudentList() {
                 </div>
 
                 <div className="col-md-4">
-                <select className="form-select">
+                <select className="form-select" value={sort} onChange={handleSort}>
                     <option>Sort By</option>
                     <option>Name A-Z</option>
                     <option>Name Z-A</option>
