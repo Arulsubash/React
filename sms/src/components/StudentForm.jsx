@@ -4,7 +4,6 @@ import { useState } from 'react';
 import axios from 'axios'; 
 
 const info = {
-    id: null,
     fullName: "",
     email: "",
     phone: "",
@@ -20,8 +19,7 @@ function StudentForm() {
     const [student, setStudent] = useState(info);
 
     const handleSubmit = async () => {
-        setStudent({ ...student, [id]: id });
-        axios.post("http://localhost:3000/students", student);
+        axios.post("http://localhost:3000/students", {id: id, ...student});
         setStudent(info);
     }
 

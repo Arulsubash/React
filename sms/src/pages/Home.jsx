@@ -36,7 +36,7 @@ function Home() {
 
     return (
         <>
-         <Navbar name="Home" id={students.length}></Navbar>
+         <Navbar name="Home" id={students.length + 1}></Navbar>
          <div className="container mt-4">
             <h2 className="mb-4">Dashboard</h2>
 
