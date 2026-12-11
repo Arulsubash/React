@@ -14,7 +14,7 @@ const router = createBrowserRouter([
     element: <Students></Students>
   },
   {
-    path: "/update/:id",
+    path: "/form/:mode/:id",
     element: <StudentForm></StudentForm>
   }
 ])

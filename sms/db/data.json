@@ -149,6 +149,16 @@
       "year": 3,
       "admissionDate": "2023-06-17",
       "profileImage": null
+    },
+    {
+      "id": "16",
+      "fullName": "Subash A",
+      "email": "128176098@sastra.ac.in",
+      "phone": "7845482898",
+      "department": "Computer Science",
+      "year": "3",
+      "admissionDate": "2023-06-20",
+      "profileImage": null
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

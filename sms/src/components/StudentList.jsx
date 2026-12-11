@@ -145,7 +145,7 @@ function StudentList() {
                             </thead>
                             <tbody>
                                 {filteredStudents.map(student => (
-                                    <tr key={student.id} onClick={()=> navigate(`/update/${student.id}`)}>
+                                    <tr key={student.id} onClick={()=> navigate(`/form/update/${student.id}`)}>
                                         <td>
                                             <img
                                                 src={student.profileImage}
