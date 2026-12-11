@@ -1,16 +1,6 @@
 {
   "students": [
     {
-      "id": "1",
-      "fullName": "Arun Kumar",
-      "email": "arun.kumar@gmail.com",
-      "phone": "9876543210",
-      "department": "Computer Science",
-      "year": 1,
-      "admissionDate": "2025-06-15",
-      "profileImage": null
-    },
-    {
       "id": "2",
       "fullName": "Priya Sharma",
       "email": "priya.sharma@gmail.com",
@@ -148,16 +138,6 @@
       "department": "Information Technology",
       "year": 3,
       "admissionDate": "2023-06-17",
-      "profileImage": null
-    },
-    {
-      "id": "16",
-      "fullName": "Subash A",
-      "email": "128176098@sastra.ac.in",
-      "phone": "7845482898",
-      "department": "Computer Science",
-      "year": "3",
-      "admissionDate": "2023-06-20",
       "profileImage": null
     }
   ],

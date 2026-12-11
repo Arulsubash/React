@@ -1,6 +1,7 @@
 import Home from "./pages/Home.jsx"
 import Students from "./components/StudentList.jsx"
 import StudentForm from "./components/StudentForm.jsx"
+import Student from "./pages/Student.jsx"
 import {createBrowserRouter, RouterProvider} from "react-router-dom"
 
 const router = createBrowserRouter([
@@ -16,6 +17,10 @@ const router = createBrowserRouter([
   {
     path: "/form/:mode/:id",
     element: <StudentForm></StudentForm>
+  },
+  {
+    path: "/student/:id",
+    element: <Student></Student>
   }
 ])
 

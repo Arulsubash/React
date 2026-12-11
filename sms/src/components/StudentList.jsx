@@ -1,7 +1,7 @@
 import useFetch from "/src/useFetch.jsx"
 import Navbar from "./Navbar.jsx"
 import { useState, useEffect } from "react"
-import {useNavigate} from 'react-router-dom'
+import {useNavigate, Link} from 'react-router-dom'
 
 function StudentList() {
     const navigate = useNavigate();
@@ -145,7 +145,7 @@ function StudentList() {
                             </thead>
                             <tbody>
                                 {filteredStudents.map(student => (
-                                    <tr key={student.id} onClick={()=> navigate(`/form/update/${student.id}`)}>
+                                    <tr key={student.id}>
                                         <td>
                                             <img
                                                 src={student.profileImage}
@@ -153,11 +153,12 @@ function StudentList() {
                                                 className="rounded-circle"/>
                                         </td>
                                         <td>{student.id}</td>
-                                        <td>{student.fullName}</td>
+                                        <td onClick={()=> navigate(`/form/update/${student.id}`)}>{student.fullName}</td>
                                         <td>{student.department}</td>
                                         <td>{student.year}</td>
                                         <td>{student.email}</td>
                                         <td>{student.phone}</td>
+                                        <td><button onClick={()=> navigate(`/student/${student.id}`)}>View Details</button></td>
                                     </tr>
                                 ))}
                             </tbody>
