@@ -1,6 +1,7 @@
 import Navbar from "/src/components/Navbar.jsx"
 import useFetch from "/src/useFetch.jsx"
 import {useState, useEffect} from 'react'
+import {useNavigate} from 'react-router-dom';
 
 const department = [
     {
@@ -18,6 +19,8 @@ const department = [
 ];
 
 function Home() {
+
+    const navigate = useNavigate();
 
     const [students, error] = useFetch("http://localhost:3000/students");
 
@@ -41,7 +44,7 @@ function Home() {
             <h2 className="mb-4">Dashboard</h2>
 
            { students && <div className="row g-4">
-                <div className="col-md-3">
+                <div className="col-md-3" onClick={()=> navigate('/students')}>
                     <div className="card text-white bg-primary shadow">
                         <div className="card-body">
                             <h5 className="card-title">students</h5>
