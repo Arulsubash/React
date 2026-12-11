@@ -7,8 +7,8 @@ const info = {
     fullName: "",
     email: "",
     phone: "",
-    department: "",
-    year: "",
+    department: "Select",
+    year: "Select",
     admissionDate: "",
     profileImage: null
 }
@@ -16,15 +16,19 @@ const info = {
 function Form(props) {
 
     const [student, setStudent] = useState(info);
-        const navigate = useNavigate();
+    const navigate = useNavigate();
 
     const handleSubmit = async (event) => {
         event.preventDefault();
         if(props.mode == "add") {
             axios.post("http://localhost:3000/students", student);
+            alert("Student Added");
+            navigate("/students");
         }
         else {
             axios.put(`http://localhost:3000/students/${props.id}`, student);
+            alert("Record Updated");
+            navigate("/students");
         }
     }
 
@@ -87,6 +91,7 @@ function Form(props) {
                 <div className="mb-3">
                     <label className="form-label">Department</label>
                     <select className="form-select" required name="department" value={student.department} onChange={handleInput}>
+                    <option disabled>Select</option>
                     <option>Computer Science</option>
                     <option>Information Technology</option>
                     <option>Commerce</option>
@@ -98,6 +103,7 @@ function Form(props) {
                 <div className="mb-3">
                     <label className="form-label">Year of Study</label>
                     <select className="form-select" required name="year" value={student.year} onChange={handleInput}>
+                    <option disabled>Select</option>
                     <option value="1">Year 1</option>
                     <option value="2">Year 2</option>
                     <option value="3">Year 3</option>
@@ -125,7 +131,7 @@ function Form(props) {
 
                 {/* Buttons */}
                 <div className="d-flex gap-2">
-                    <button type="submit" className="btn btn-primary" onClick={() => navigate("/students")}>Submit</button>
+                    <button type="submit" className="btn btn-primary">Submit</button>
 
                     <button type="button" className="btn btn-secondary" onClick={()=> navigate("/students")}>
                     Cancel
