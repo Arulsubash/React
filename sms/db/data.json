@@ -1,26 +1,6 @@
 {
   "students": [
     {
-      "id": "2",
-      "fullName": "Priya Sharma",
-      "email": "priya.sharma@gmail.com",
-      "phone": "9876543211",
-      "department": "Information Technology",
-      "year": 2,
-      "admissionDate": "2024-07-10",
-      "profileImage": null
-    },
-    {
-      "id": "3",
-      "fullName": "Rahul Raj",
-      "email": "rahul.raj@gmail.com",
-      "phone": "9876543212",
-      "department": "Computer Science",
-      "year": 3,
-      "admissionDate": "2023-06-20",
-      "profileImage": null
-    },
-    {
       "id": "4",
       "fullName": "Divya Priya",
       "email": "divya.priya@gmail.com",
@@ -88,16 +68,6 @@
       "department": "Information Technology",
       "year": 1,
       "admissionDate": "2025-07-01",
-      "profileImage": null
-    },
-    {
-      "id": "11",
-      "fullName": "Praveen Kumar",
-      "email": "praveen.kumar@gmail.com",
-      "phone": "9876543220",
-      "department": "Computer Science",
-      "year": 2,
-      "admissionDate": "2024-06-28",
       "profileImage": null
     },
     {

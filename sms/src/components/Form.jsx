@@ -21,12 +21,12 @@ function Form(props) {
     const handleSubmit = async (event) => {
         event.preventDefault();
         if(props.mode == "add") {
-            axios.post("http://localhost:3000/students", student);
+            await axios.post("http://localhost:3000/students", student);
             alert("Student Added");
             navigate("/students");
         }
         else {
-            axios.put(`http://localhost:3000/students/${props.id}`, student);
+            await axios.put(`http://localhost:3000/students/${props.id}`, student);
             alert("Record Updated");
             navigate("/students");
         }

@@ -10,9 +10,10 @@ function StudentCard() {
     const deleteRecord = async () => {
         let choice = confirm("The record permenently deleted, Are you sure do you want to continue.");
         if(choice){
-            axios.delete(`http://localhost:3000/students/${id}`);
+            await axios.delete(`http://localhost:3000/students/${id}`);
             alert("Record Deleted.");
             navigate("/students");
+            
         }
     }
 
